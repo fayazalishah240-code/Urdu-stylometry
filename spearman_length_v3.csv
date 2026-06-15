@@ -1,0 +1,10 @@
+Poet,Metric,Spearman_r,p
+Ghalib,ttr,-0.587,0.027
+Ghalib,mattr,0.257,0.375
+Ghalib,hrat,-0.688,0.007
+Faiz,ttr,-0.525,0.044
+Faiz,mattr,0.132,0.639
+Faiz,hrat,-0.289,0.296
+Ahmad Faraz,ttr,-0.645,0.009
+Ahmad Faraz,mattr,-0.114,0.685
+Ahmad Faraz,hrat,-0.327,0.234

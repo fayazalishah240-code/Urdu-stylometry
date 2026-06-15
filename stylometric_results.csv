@@ -1,0 +1,4 @@
+Poet,Total Words,Unique Words,TTR,MSTTR,Avg Word Length,Hapax Count,Hapax Ratio,Avg Line Length,Yule's K
+Ghalib,1713,816,0.4764,0.8106,5.467,646,0.7917,6.598,78.67
+Faiz,1851,797,0.4306,0.7903,4.625,575,0.7215,6.367,66.67
+Ahmad Faraz,1454,535,0.368,0.7476,4.117,366,0.6841,7.728,85.66

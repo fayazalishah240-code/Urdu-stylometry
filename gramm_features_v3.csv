@@ -1,0 +1,7 @@
+Feature,Ghalib_n,Ghalib_1k,Faiz_n,Faiz_1k,Faraz_n,Faraz_1k,chi2,p_raw,p_Holm
+Past-tense (thā/thī/the/thīñ),31,18.1,3,1.6,21,14.4,24.569,0.0,0.0
+Pronoun I (maiñ),6,3.5,3,1.6,4,2.8,1.24,0.538,1.0
+Pronoun we (ham),17,9.9,4,2.2,15,10.3,10.365,0.0056,0.0281
+Pronoun your (tirā/tirī),3,1.8,4,2.2,5,3.4,1.004,0.6053,1.0
+Vocative (ai),4,2.3,7,3.8,2,1.4,1.89,0.3886,1.0
+Heart (dil),10,5.8,12,6.5,11,7.6,0.363,0.8339,1.0

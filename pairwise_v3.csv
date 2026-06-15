@@ -1,0 +1,13 @@
+Metric,Pair,U,p_raw,p_Holm,Cliff_delta
+ttr,Ghalib vs Faiz,146.0,0.0771,0.2314,0.39
+ttr,Ghalib vs Ahmad Faraz,142.0,0.1112,0.2314,0.352
+ttr,Faiz vs Ahmad Faraz,109.0,0.901,0.901,-0.031
+mattr,Ghalib vs Faiz,117.0,0.6157,1.0,0.114
+mattr,Ghalib vs Ahmad Faraz,125.0,0.3947,1.0,0.19
+mattr,Faiz vs Ahmad Faraz,136.0,0.3401,1.0,0.209
+awl,Ghalib vs Faiz,149.0,0.0576,0.0576,0.419
+awl,Ghalib vs Ahmad Faraz,191.0,0.0002,0.0006,0.819
+awl,Faiz vs Ahmad Faraz,174.5,0.0107,0.0215,0.551
+hrat,Ghalib vs Faiz,179.0,0.0013,0.004,0.705
+hrat,Ghalib vs Ahmad Faraz,169.0,0.0056,0.0112,0.61
+hrat,Faiz vs Ahmad Faraz,72.0,0.0971,0.0971,-0.36
